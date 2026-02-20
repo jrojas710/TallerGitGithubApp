@@ -65,7 +65,7 @@ fun TarjetaPresentacion() {
             Spacer(modifier = Modifier.height(16.dp))
 
             Text(
-                text = "Juan Camilo Rojas",
+                text = "Juan Camilo Rojass",
                 fontWeight = FontWeight.Bold,
                 style = MaterialTheme.typography.titleLarge
             )
