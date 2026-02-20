@@ -52,7 +52,6 @@ fun TarjetaPresentacion() {
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
 
-            // 👇 AQUÍ ESTÁ TU IMAGEN
             Image(
                 painter = painterResource(id = R.drawable.foto),
                 contentDescription = "Foto de perfil",
@@ -82,6 +81,17 @@ fun TarjetaPresentacion() {
                 Text("CORREO: jrojas710@unab.edu.co")
                 Text("CIUDAD: BUCARAMANGA, COLOMBIA")
             }
+
+            Spacer(modifier = Modifier.height(20.dp))
+
+            // 🔥 PÁRRAFO DE INTERESES
+            Text(
+                text = "Me gusta tocar guitarra, programar y aprender cosas nuevas todos los días. " +
+                        "Amo los perros, disfruto la vida, la música, la tecnología y agregar cosas random " +
+                        "que hagan cada día más interesante. Siempre estoy buscando crecer personal y profesionalmente.",
+                style = MaterialTheme.typography.bodyMedium,
+                modifier = Modifier.padding(horizontal = 8.dp)
+            )
 
             Spacer(modifier = Modifier.height(20.dp))
 
