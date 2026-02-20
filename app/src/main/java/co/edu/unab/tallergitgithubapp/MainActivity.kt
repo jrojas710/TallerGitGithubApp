@@ -80,7 +80,7 @@ fun TarjetaPresentacion() {
             Column(modifier = Modifier.fillMaxWidth()) {
                 Text("EDAD: 18 años")
                 Text("CORREO: jrojas710@unab.edu.co")
-                Text("CIUDAD: BUCARAMANGA")
+                Text("CIUDAD: BUCARAMANGA, COLOMBIA")
             }
 
             Spacer(modifier = Modifier.height(20.dp))
